@@ -78,13 +78,12 @@ I'm a passionate tech enthusiast with a strong background in Python programming,
 
 <!-- Snake Game Repo View -->
 
+
+
 <!-- Count -->
 <p align="center">
   <img src="https://visitcount.itsvg.in/api?id=Krishnabyte&label=Visitors&color=0&icon=0&pretty=true" />
 </p>
-
-
-
 
 <!-- Count -->
 
